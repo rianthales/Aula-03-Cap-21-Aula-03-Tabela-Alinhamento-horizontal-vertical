@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabarito - Alinhamento em Tabelas</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        table {
+            /* lagura */
+            width: 400px;
+            /* Altura */
+            height: 400px;
+            /* Para unir as linhas entre as celulas */
+            border-collapse: collapse;
+        }
+
+        td {
+            border: 1px solid black;
+            padding: 8px;
+            /* Alinhamento horizontal 
+                - center - centro
+                - left - esquerda
+                - right - direita
+            */
+            text-align: center;
+            /* Alinhamento vertical
+                - top - em cima
+                - bottom - em baixo
+                - middle - no centro
+            */
+            vertical-align: middle;
+        }
+
+        tr.linha {
+            height: 50px;
+        }
+        tr.linha2{
+            height: 70px;
+        }
+
+        .esquerda {
+            text-align: left
+        }
+
+        .direita {
+            text-align: right;
+        }
+
+        .topo {
+            vertical-align: top;
+        }
+
+        .baixo {
+            vertical-align: bottom;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Gabarito - Trabalhando com alinhamento</h1>
+    <table>
+        <tr class="linha">
+            <!-- Primeira linha -->
+            <td class="esquerda">A1 <br>(esquerda)</td>
+            <td>B1 <br>(padrão centro)</td>
+            <td class="direita">C1 <br>(direita)</td>
+        </tr>
+        <tr>
+            <!-- Segunda linha -->
+            <td class="topo">A2 <br>(topo)</td>
+            <td>B2 <br>(padrão)</td>
+            <td class="baixo">C2 <br>(baixo)</td>
+        </tr>
+        <tr>
+            <!-- Terceira linha -->
+            <td class="topo">A3 <br>(topo)</td>
+            <td class="baixo">B3 <br>(baixo)</td>
+            <td>C3 <br>(padrão)</td>
+        </tr>
+        <tr class="linha2">
+            <!-- Quarta linha -->
+            <td>A4</td>
+            <td class="direita">1000 <br>(número à direita)</td>
+            <td>C4</td>
+        </tr>
+    </table>
+
+</body>
+
+</html>
